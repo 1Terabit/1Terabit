@@ -10,7 +10,7 @@
 
 ```javascript
 const me = {
-    experience: "9+ years architecting scalable digital products",
+    experience: "10+ years architecting scalable digital products",
     specialties: ["High-Concurrency Backend", "Distributed Systems", "Platform Foundations"],
     focus: "Performance Optimization & AI-Driven Development",
     currentTools: ["Python", "Java", "Go", "Rust", "TypeScript", "Kafka", "AWS"],
