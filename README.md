@@ -62,15 +62,3 @@ const me = {
 </td>
 </tr>
 </table>
-
-## 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=1terabit&show_icons=true&theme=tokyonight&count_private=true" alt="Edwar's GitHub Stats" height="180" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1terabit&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" height="180" />
-</p>
-
-
-
-
-------
