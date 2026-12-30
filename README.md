@@ -28,3 +28,22 @@ const me = {
   },
   openTo: "Staff/Senior Full-Stack, Backend, Cloud Infrastructure & AI Consulting"
 };
+
+🚀 Selected Open-Source & Architecture Work
+
+    faspi (Rust / crates.io) — CLI generator for hexagonal-architecture FastAPI services with optional SQLAlchemy, JWT auth, Redis, Celery, and Supabase integrations.
+
+    Tepuy (Rust) — Sovereign secure communications & onion-routing architecture designed to decouple enterprise IP from restrictive copyleft forks.
+
+    HelpyBot — B2B multi-agent orchestration & workflow automation platform (Node.js, TypeScript, Go, PostgreSQL, Redis Pub/Sub).
+
+    Ruta Activa — Real-time fleet telemetry, spatial routing, and last-mile orchestration platform with low-overhead transport.
+
+🛠️ Tech Stack & Ecosystem
+📫 Connect
+
+    LinkedIn: linkedin.com/in/susarraed
+
+    GitHub: github.com/1terabit
+
+    Email: susarraed@gmail.com
