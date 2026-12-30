@@ -1,62 +1,30 @@
-# Hi there 👋
+# Hi there 👋 — Edwar Susarra
 
 <p align="center">
-<img src="https://img.shields.io/badge/Senior%20Software%20Engineer-Staff%20Level-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Performance%20Specialist-Optimization-green?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI--Augmented-Efficiency-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Staff%20%2F%20Senior%20Architect-Distributed%20Systems-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud%20%26%20Platform-AWS%20%7C%20Kubernetes-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI--Native%20Engineering-Agentic%20Workflows-EA580C?style=for-the-badge" />
 </p>
+
+> Independent Principal Consultant & Tech Lead building high-availability distributed systems, payment/logistics engines, sovereign Rust tooling, and multi-agent AI platforms.
 
 ## 👨‍💻 My Profile in Code
 
-```javascript
+```ts
 const me = {
-    experience: "10+ years architecting scalable digital products",
-    specialties: ["High-Concurrency Backend", "Distributed Systems", "Platform Foundations"],
-    focus: "Performance Optimization & AI-Driven Development",
-    currentTools: ["Python", "Java", "Go", "Rust", "TypeScript", "Kafka", "AWS"],
-    philosophy: "Building for 99.99% uptime and zero-friction developer experience",
-    status: {
-        collaboratingOn: "Complex Backend Architectures & Micro-frontend ecosystems",
-        exploring: "Autonomous AI Agents & LLM Orchestration",
-        mentoring: "Software Design Patterns & Clean Architecture"
-    }
+  role: "Principal Consultant, Tech Lead & Systems Architect",
+  experience: "10+ years in distributed systems, cloud-native backends & full-stack delivery",
+  specialties: [
+    "High-Concurrency & Event-Driven Systems",
+    "Payment Ledgers, Logistics & Legacy Decoupling",
+    "Cloud Foundations (AWS, EKS, Cost/Payload Optimization)",
+    "Agentic Workflows & MCP Tooling"
+  ],
+  coreStack: ["Rust", "Go", "TypeScript", "Node.js", "Python", "Java", "PostgreSQL", "Kafka", "Redis"],
+  highlights: {
+    cencosudLogistics: "100k+ daily tx peaks, 99.99% target resilience",
+    latamModernization: "-30% API latency, >80% test coverage",
+    telemetryEfficiency: "10x payload reduction in real-time routing"
+  },
+  openTo: "Staff/Senior Full-Stack, Backend, Cloud Infrastructure & AI Consulting"
 };
-```
-
-## 🛠️ Tech Stack & Ecosystem
-
-<table align="center">
-<tr>
-<td align="center" width="250"><strong>Core Languages</strong></td>
-<td align="center" width="250"><strong>Backend & Data</strong></td>
-<td align="center" width="250"><strong>Infrastructure & Cloud</strong></td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=python,ts,go,rust,java,js" />
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,spring,kafka,postgres,redis" />
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,terraform,githubactions" />
-</td>
-</tr>
-</table>
-
-<table align="center">
-<tr>
-<td align="center" width="380"><strong>Frontend & Tooling</strong></td>
-<td align="center" width="380"><strong>AI & Productivity</strong></td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=angular,react,nextjs,tailwind,jest,cypress" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI_SDK-412991?style=flat-square&logo=openai&logoColor=white" />
-    <img src="https://img.shields.io/badge/Langchain-412991?style=flat-square&logo=Langchain&logoColor=black" />
-</td>
-</tr>
-</table>
