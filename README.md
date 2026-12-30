@@ -10,40 +10,47 @@
 
 ## 👨‍💻 My Profile in Code
 
-```ts
-const me = {
-  role: "Principal Consultant, Tech Lead & Systems Architect",
-  experience: "10+ years in distributed systems, cloud-native backends & full-stack delivery",
-  specialties: [
-    "High-Concurrency & Event-Driven Systems",
-    "Payment Ledgers, Logistics & Legacy Decoupling",
-    "Cloud Foundations (AWS, EKS, Cost/Payload Optimization)",
-    "Agentic Workflows & MCP Tooling"
-  ],
-  coreStack: ["Rust", "Go", "TypeScript", "Node.js", "Python", "Java", "PostgreSQL", "Kafka", "Redis"],
-  highlights: {
-    cencosudLogistics: "100k+ daily tx peaks, 99.99% target resilience",
-    latamModernization: "-30% API latency, >80% test coverage",
-    telemetryEfficiency: "10x payload reduction in real-time routing"
-  },
-  openTo: "Staff/Senior Full-Stack, Backend, Cloud Infrastructure & AI Consulting"
-};
+<div align="center">
 
-🚀 Selected Open-Source & Architecture Work
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=155&section=header&text=Edwar%20Susarra&fontSize=38&fontAlignY=38&desc=Principal%20Consultant%20%C2%B7%20Distributed%20Systems%20%C2%B7%20Cloud%20%26%20AI%20Architect&descAlignY=63&descColor=cbd5e1" alt="Edwar Susarra" />
 
-    faspi (Rust / crates.io) — CLI generator for hexagonal-architecture FastAPI services with optional SQLAlchemy, JWT auth, Redis, Celery, and Supabase integrations.
+<br/>
 
-    Tepuy (Rust) — Sovereign secure communications & onion-routing architecture designed to decouple enterprise IP from restrictive copyleft forks.
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/susarraed)
+[![GitHub](https://img.shields.io/badge/-1terabit-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/1terabit)
+[![crates.io](https://img.shields.io/badge/-faspi-dea584?style=flat-square&logo=rust&logoColor=111827)](https://crates.io)
+[![Email](https://img.shields.io/badge/-Email-0284c7?style=flat-square&logo=maildotru&logoColor=white)](mailto:susarraed@gmail.com)
 
-    HelpyBot — B2B multi-agent orchestration & workflow automation platform (Node.js, TypeScript, Go, PostgreSQL, Redis Pub/Sub).
+</div>
 
-    Ruta Activa — Real-time fleet telemetry, spatial routing, and last-mile orchestration platform with low-overhead transport.
+<br/>
 
-🛠️ Tech Stack & Ecosystem
-📫 Connect
+> **10+ years** designing high-availability backends, payment & logistics engines, legacy decoupling, and multi-agent AI workflows across **Rust, Go, TypeScript, Node.js, Python, and AWS**.
 
-    LinkedIn: linkedin.com/in/susarraed
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>+10 yrs</strong><br/><sub>Systems &amp; Delivery</sub></td>
+    <td align="center" width="25%"><strong>100k+/day</strong><br/><sub>Peak Tx Scale</sub></td>
+    <td align="center" width="25%"><strong>-30% / -40%</strong><br/><sub>Latency &amp; Dispatch</sub></td>
+    <td align="center" width="25%"><strong>10x</strong><br/><sub>Telemetry Payload Cut</sub></td>
+  </tr>
+</table>
 
-    GitHub: github.com/1terabit
+## Selected Work
 
-    Email: susarraed@gmail.com
+| Project | Domain | Stack | Focus |
+| :--- | :--- | :--- | :--- |
+| **`faspi`** | Developer Tooling | Rust, FastAPI | Hexagonal CLI generator (auth, Redis, Celery, Supabase) |
+| **Tepuy** | Secure Comms | Rust | Sovereign onion-routing &amp; IP isolation from copyleft forks |
+| **HelpyBot** | B2B Automation | Go, TS, Node, PG, Redis | Multi-agent orchestration &amp; async workflows |
+| **Ruta Activa** | Last-Mile &amp; Fleet | Go, Node, K8s | Real-time telemetry, routing &amp; low-overhead transport |
+
+## Stack
+
+```text
+Languages    Rust · Go · TypeScript · JavaScript · Python · Java
+Backend      Node.js · NestJS · FastAPI · Event-Driven · Hexagonal / ACL
+Data         PostgreSQL · MongoDB · Redis · Apache Kafka · RabbitMQ
+Cloud & Ops  AWS · EKS / Kubernetes · Docker · Terraform · CI/CD · RCA
+Frontend     React · Next.js · Angular · WebSockets
+AI & Agents  MCP · Agentic Workflows · Claude Code · Cursor · OpenCode
